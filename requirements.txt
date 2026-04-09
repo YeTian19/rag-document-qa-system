@@ -1,0 +1,8 @@
+streamlit
+pypdf
+python-docx
+sentence-transformers
+scikit-learn
+numpy
+openai
+load_dotenv
